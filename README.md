@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Curiosity Is All You Need, by AIAYN-creator. Chemistry and math undergraduate who builds tools for the lab.">
+  <img src="assets/header-light.svg" width="100%" alt="Curiosity Is All You Need, by AIAYN-creator. Chemistry and mathematics undergraduate who builds tools for the lab.">
 </picture>
 
 <p align="center"><b>Abstract</b></p>
@@ -24,6 +24,7 @@ Each project is an element, grouped by family. Click one to open it.
 <a href="https://github.com/AIAYN-creator/vernier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/vn-dark.svg"><img src="assets/tiles/vn-light.svg" width="150" alt="Vn: Vernier, LLM-driven lab robotics"></picture></a>
 <a href="https://github.com/AIAYN-creator/Histos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hs-dark.svg"><img src="assets/tiles/hs-light.svg" width="150" alt="Hs: Histos, human-AI task board"></picture></a>
 <a href="https://github.com/AIAYN-creator/Ego-Audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ea-dark.svg"><img src="assets/tiles/ea-light.svg" width="150" alt="Ea: Ego Audit, honest backtests for trading bots"></picture></a>
+<a href="https://github.com/AIAYN-creator/graffiti-counterexamples"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/gf-dark.svg"><img src="assets/tiles/gf-light.svg" width="150" alt="Gf: Graffiti, counterexamples to graph conjectures, checked in Lean 4"></picture></a>
 </p>
 
 <p align="center">
@@ -35,7 +36,7 @@ Each project is an element, grouped by family. Click one to open it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/legend-dark.svg">
-  <img src="assets/legend-light.svg" width="100%" alt="Legend: teal is chemistry and the lab, purple is human-in-the-loop AI, coral is side quests. Top left of each tile is the atomic number, top right the number of commits.">
+  <img src="assets/legend-light.svg" width="100%" alt="Legend: teal is chemistry and the lab, purple is human-in-the-loop AI, gold is mathematics, coral is side quests. Top left of each tile is the atomic number, top right the number of commits.">
 </picture>
 
 ## 2. Selected findings
@@ -53,6 +54,8 @@ One number per finding, with the claim it supports. Every card links to the evid
 <a href="https://github.com/AIAYN-creator/Histos/blob/main/CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/histos-dark.svg"><img src="assets/findings/histos-light.svg" width="49%" alt="Histos · scale tests: 18 s → under 1 s. Status with 2,000 closed cards in five vaults, caught before release."></picture></a>
 <a href="https://github.com/AIAYN-creator/Apuntes.md/tree/main/docs/galeria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/apuntes-dark.svg"><img src="assets/findings/apuntes-light.svg" width="49%" alt="Apuntes.md · handwritten notes: 0 words invented. Eleven pages of biochemistry notes to Markdown, checked word by word."></picture></a>
 <a href="https://github.com/AIAYN-creator/Ego-Audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/egoaudit-dark.svg"><img src="assets/findings/egoaudit-light.svg" width="49%" alt="Ego Audit · SPY, 2022–2024: +14.1 % → +5.3 %. A 20-day moving average after fees and slippage. Buy-and-hold made +19.2 %."></picture></a>
+<a href="https://github.com/AIAYN-creator/graffiti-counterexamples/blob/main/lean/GraffitiLean/Brouwer_DQ_Tadpole33.lean"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/graffiti-dark.svg"><img src="assets/findings/graffiti-light.svg" width="49%" alt="Graffiti · Lean 4: 42.48 > 41. Six vertices break a 2021 spectral conjecture on graphs; the arithmetic is checked in Lean 4, with no sorry."></picture></a>
+<a href="https://github.com/AIAYN-creator/graffiti-counterexamples/blob/main/graveyard/FALSE_POSITIVES.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/graveyard-dark.svg"><img src="assets/findings/graveyard-light.svg" width="49%" alt="Graffiti · caught by Lean: μ* = 2 → 1. Python said a double star broke two conjectures; Lean found a maximal matching of size 1, and the bug was a hardcoded value."></picture></a>
 <a href="https://github.com/AIAYN-creator/lumen-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/lumen-dark.svg"><img src="assets/findings/lumen-light.svg" width="49%" alt="Lumen TV · one Sunday: 2009. A TV with nothing smart in it, turned into a home dashboard with a phone remote."></picture></a>
 <a href="https://github.com/AIAYN-creator/Mi-Filmo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/mifilmo-dark.svg"><img src="assets/findings/mifilmo-light.svg" width="49%" alt="Mi Filmo · film diary: 0 servers. Static HTML and your own GitHub repository; every film you log is a commit."></picture></a>
 </p>

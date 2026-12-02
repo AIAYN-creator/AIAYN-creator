@@ -40,6 +40,11 @@ FAMILIES = {
         "light": ("#EEEDFE", "#534AB7", "#26215C", "#534AB7"),
         "dark": ("#1C1940", "#7F77DD", "#DEDCFA", "#AFA9EC"),
     },
+    "maths": {
+        "label": "Mathematics",
+        "light": ("#FBF3DB", "#8A6500", "#3B2B00", "#8A6500"),
+        "dark": ("#2A2006", "#C9A227", "#F6E8BC", "#E0C266"),
+    },
     "side": {
         "label": "Side quests",
         "light": ("#FAECE7", "#993C1D", "#4A1B0C", "#993C1D"),
@@ -62,6 +67,7 @@ ELEMENTS = [
     ("Vn", "Vernier", "vernier", "agents", "LLM lab robotics"),
     ("Hs", "Histos", "Histos", "agents", "human-AI board"),
     ("Ea", "Ego Audit", "Ego-Audit", "agents", "backtest honesty"),
+    ("Gf", "Graffiti", "graffiti-counterexamples", "maths", "Lean 4 refutations"),
     ("Lu", "Lumen TV", "lumen-tv", "side", "2009 TV, reborn"),
     ("Rc", "Recetas", "Recetas-", "side", "Gantt recipes"),
     ("Mf", "Mi Filmo", "Mi-Filmo", "side", "film diary in git"),
@@ -91,6 +97,10 @@ FINDINGS = [
      "Eleven pages of biochemistry notes to Markdown, checked word by word against the page. Doubts are marked, not filled."),
     ("egoaudit", "agents", "Ego Audit · SPY, 2022–2024", "+14.1 % → +5.3 %",
      "A 20-day moving average after fees and slippage. Buy-and-hold made +19.2 %."),
+    ("graffiti", "maths", "Graffiti · Lean 4", "42.48 > 41",
+     "Six vertices break a 2021 spectral conjecture on graphs. The arithmetic is checked in Lean 4, with no sorry."),
+    ("graveyard", "maths", "Graffiti · caught by Lean", "μ* = 2 → 1",
+     "Python said a double star broke two conjectures. Lean found a maximal matching of size 1: the bug was a hardcoded value."),
     ("lumen", "side", "Lumen TV · one Sunday", "2009",
      "A TV with nothing smart in it, turned into a home dashboard with a phone remote."),
     ("mifilmo", "side", "Mi Filmo · film diary", "0 servers",
@@ -175,13 +185,13 @@ def header(mode: str) -> str:
     body = (
         # the preprint stamp running up the left margin
         f'<text transform="translate(26 {h-14}) rotate(-90)" font-family="{SERIF}" font-size="12" fill="{p["soft"]}" letter-spacing="0.5">'
-        f"preprint 2611.04 [physics.chem-ph]</text>"
+        f"preprint 2611.04v2 [physics.chem-ph]</text>"
         f'<line x1="44" y1="14" x2="44" y2="{h-14}" stroke="{p["rule"]}" stroke-width="1"/>'
         f'<text x="{cx}" y="92" text-anchor="middle" font-family="{SERIF}" font-size="46" fill="{p["ink"]}">Curiosity Is All You Need</text>'
         f'<text x="{cx}" y="140" text-anchor="middle" font-family="{SERIF}" font-size="21" fill="{p["ink"]}">AIAYN-creator'
         f'<tspan baseline-shift="super" font-size="13">1</tspan></text>'
         f'<text x="{cx}" y="170" text-anchor="middle" font-family="{SERIF}" font-size="15" font-style="italic" fill="{p["soft"]}">'
-        f'<tspan font-size="11" baseline-shift="super">1</tspan>Chemistry undergraduate who builds tools for the lab</text>'
+        f'<tspan font-size="11" baseline-shift="super">1</tspan>Chemistry and mathematics undergraduate who builds tools for the lab</text>'
         f'<line x1="{cx-170}" y1="200" x2="{cx+170}" y2="200" stroke="{p["rule"]}" stroke-width="1"/>'
         f'<text x="{cx}" y="226" text-anchor="middle" font-family="{SERIF}" font-size="14" fill="{p["soft"]}">'
         f"Being curious saved my life. AI is cool, I guess.</text>"
@@ -191,7 +201,7 @@ def header(mode: str) -> str:
 
 def legend(mode: str) -> str:
     p = PAGE[mode]
-    w, h = 900, 40
+    w, h = 900, 62
     x, parts = 0, []
     for fam in FAMILIES.values():
         fill, stroke, _ink, _soft = fam[mode]
@@ -202,10 +212,10 @@ def legend(mode: str) -> str:
         )
         x += 34 + int(len(label) * 7.6) + 26
     parts.append(
-        f'<text x="{w-2}" y="25" text-anchor="end" font-family="{MONO}" font-size="12" fill="{p["soft"]}">'
+        f'<text x="1" y="54" font-family="{MONO}" font-size="12" fill="{p["soft"]}">'
         f"top left: atomic number · top right: mass (commits)</text>"
     )
-    return svg(w, h, "".join(parts), "Legend: three families of projects; the number on the right is the commit count")
+    return svg(w, h, "".join(parts), "Legend: four families of projects; the number on the right is the commit count")
 
 
 def finding(card: tuple, mode: str) -> str:
