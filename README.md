@@ -5,9 +5,9 @@
 
 <p align="center"><b>Abstract</b></p>
 
-I study chemistry and write software for the parts of science nobody bothers to automate: setting up and reading quantum chemistry calculations, turning raw lab data into figures, chasing references through the literature, cleaning up handwritten notes. Lately it has spilled off the screen, into firmware and CAD for a lab robot, and into the mathematics underneath all of it. A lot of it is built together with AI agents, and a lot of it is about the same question: how to let an agent do real work while a human still decides what gets through.
+I study chemistry and mathematics, and write software for the parts of science nobody bothers to automate: setting up and reading quantum chemistry calculations, turning raw lab data into figures, chasing references through the literature, cleaning up handwritten notes. Lately it has spilled off the screen, into firmware and CAD for a lab robot, and into proofs: hunting counterexamples to graph-theory conjectures and checking them in Lean 4. A lot of it is built together with AI agents, and a lot of it is about the same question: how to let an agent do real work while a human still decides what gets through.
 
-**Keywords:** computational chemistry · lab automation · robotics · human-in-the-loop agents · local-first software
+**Keywords:** computational chemistry · lab automation · robotics · human-in-the-loop agents · formal verification · local-first software
 
 ## 1. Results
 
@@ -62,7 +62,7 @@ One number per finding, with the claim it supports. Every card links to the evid
 
 ## 3. Methods
 
-Python, TypeScript, Svelte, C++, Kotlin, Java, LaTeX, Bash, and Gaussian for the quantum chemistry.
+Python, TypeScript, Svelte, C++, Kotlin, Java, LaTeX, Bash, Lean 4 for the proofs, and Gaussian for the quantum chemistry.
 
 The language is rarely the hard part any more: an agent can write in almost any of them [1]. The scarce part is judgement. Choosing the question, knowing what a right answer looks like before it arrives, building the check that catches a wrong one, and deciding what ships. That part stays human.
 
