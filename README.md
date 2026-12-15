@@ -24,6 +24,9 @@ Each project is an element, grouped by family. Click one to open it.
 <a href="https://github.com/AIAYN-creator/brightpoint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/bp-dark.svg"><img src="assets/tiles/bp-light.svg" width="150" alt="Bp: Brightpoint, LLM-driven lab robotics"></picture></a>
 <a href="https://github.com/AIAYN-creator/Histos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/hs-dark.svg"><img src="assets/tiles/hs-light.svg" width="150" alt="Hs: Histos, human-AI task board"></picture></a>
 <a href="https://github.com/AIAYN-creator/Ego-Audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ea-dark.svg"><img src="assets/tiles/ea-light.svg" width="150" alt="Ea: Ego Audit, honest backtests for trading bots"></picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/AIAYN-creator/graffiti-counterexamples"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/gf-dark.svg"><img src="assets/tiles/gf-light.svg" width="150" alt="Gf: Graffiti, graph-theory conjectures refuted and closed, checked in Lean 4 and Mathlib"></picture></a>
 </p>
 
