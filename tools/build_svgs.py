@@ -107,8 +107,8 @@ FINDINGS = [
      "The literature proved it from 226 vertices up. Exhaustive search, MILP and SAT close every smaller order."),
     ("lumen", "side", "Lumen TV · one Sunday", "2009",
      "A TV with nothing smart in it, turned into a home dashboard with a phone remote."),
-    ("mifilmo", "side", "Mi Filmo · film diary", "0 servers",
-     "Static HTML and your own GitHub repository. Every film you log is a commit, with its date and its message."),
+    ("e1vse2", "side", "E1vsE2 · tram platforms", "1 request / 20 s",
+     "Two platforms, one display that can’t see the other. It says where the next tram leaves, asking once however many people use it."),
 ]
 
 
