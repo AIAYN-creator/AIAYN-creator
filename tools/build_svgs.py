@@ -71,7 +71,7 @@ ELEMENTS = [
     ("Lu", "Lumen TV", "lumen-tv", "side", "2009 TV, reborn"),
     ("Rc", "Recetas", "Recetas-", "side", "Gantt recipes"),
     ("Mf", "Mi Filmo", "Mi-Filmo", "side", "film diary in git"),
-    ("Ty", "Track Your Way", "Habit-Tracker", "side", "local-first habits"),
+    ("Ev", "E1vsE2", "E1vsE2", "side", "which platform, live"),
 ]
 
 # Findings cards: (file id, family, label, big number, claim). Each claim comes

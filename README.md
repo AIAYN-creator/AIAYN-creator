@@ -34,7 +34,7 @@ Each project is an element, grouped by family. Click one to open it.
 <a href="https://github.com/AIAYN-creator/lumen-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lu-dark.svg"><img src="assets/tiles/lu-light.svg" width="150" alt="Lu: Lumen TV, a 2009 TV reborn"></picture></a>
 <a href="https://github.com/AIAYN-creator/Recetas-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/rc-dark.svg"><img src="assets/tiles/rc-light.svg" width="150" alt="Rc: Recetas, recipes as Gantt charts"></picture></a>
 <a href="https://github.com/AIAYN-creator/Mi-Filmo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/mf-dark.svg"><img src="assets/tiles/mf-light.svg" width="150" alt="Mf: Mi Filmo, a film diary stored in git"></picture></a>
-<a href="https://github.com/AIAYN-creator/Habit-Tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ty-dark.svg"><img src="assets/tiles/ty-light.svg" width="150" alt="Ty: Track Your Way, local-first habit tracker"></picture></a>
+<a href="https://github.com/AIAYN-creator/E1vsE2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/ev-dark.svg"><img src="assets/tiles/ev-light.svg" width="150" alt="Ev: E1vsE2, which platform the next tram leaves from, live"></picture></a>
 </p>
 
 <picture>
