@@ -148,10 +148,13 @@ def refresh(data: dict) -> dict:
 
 # ---------------------------------------------------------------- drawing
 
+QUOTE = {'"': "&quot;"}
+
+
 def svg(width: int, height: int, body: str, title: str) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-        f'viewBox="0 0 {width} {height}" role="img" aria-label="{escape(title)}">'
+        f'viewBox="0 0 {width} {height}" role="img" aria-label="{escape(title, QUOTE)}">'
         f"<title>{escape(title)}</title>{body}</svg>\n"
     )
 
