@@ -65,7 +65,15 @@ One number per finding, with the claim it supports. Every card links to the evid
 <a href="https://github.com/AIAYN-creator/E1vsE2/blob/main/docs/en/how-it-works.md#going-easy-on-metrovalencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/e1vse2-dark.svg"><img src="assets/findings/e1vse2-light.svg" width="49%" alt="E1vsE2 · tram platforms: 1 request every 20 s. Two platforms, one display that cannot see the other; it says where the next tram leaves, asking once however many people use it."></picture></a>
 </p>
 
-## 3. Methods
+## 3. Peer review
+
+First pull request merged into someone else's repository, on 24 December 2026: an entry for a [community catalogue of public data sources](https://github.com/BquantFinance/Administracion-fuentes-publicas), written for developers and AI agents. It documents how to query one open-data portal and the traps that change the numbers, each checked with real calls.
+
+<p align="center">
+<a href="https://github.com/BquantFinance/Administracion-fuentes-publicas/pull/18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/findings/upstream-dark.svg"><img src="assets/findings/upstream-light.svg" width="49%" alt="Merged upstream · open public data: 2000 of 4929. What a public map server returns if you ask once, with no error; the entry gives the three requests that get it all."></picture></a>
+</p>
+
+## 4. Methods
 
 Python, TypeScript, Svelte, C++, Kotlin, Java, LaTeX, Bash, Lean 4 for the proofs, and Gaussian for the quantum chemistry.
 
