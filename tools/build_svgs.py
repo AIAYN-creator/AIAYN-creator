@@ -109,6 +109,9 @@ FINDINGS = [
      "A TV with nothing smart in it, turned into a home dashboard with a phone remote."),
     ("e1vse2", "side", "E1vsE2 · tram platforms", "1 request / 20 s",
      "Two platforms, one display that can’t see the other. It says where the next tram leaves, asking once however many people use it."),
+    # Shown on its own in the "Peer review" section: merged into someone else's repository.
+    ("upstream", "side", "Merged upstream · open public data", "2000 of 4929",
+     "What a public map server returns if you ask once, with no error. The entry gives the three requests that get it all."),
 ]
 
 
